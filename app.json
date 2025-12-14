@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "WriteFlow",
+    "slug": "writeflow-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "jsEngine": "hermes",
+    "newArchEnabled": true,
+    "extra": {
+      "apiBaseUrl": "https://write-flow-delta.vercel.app"
+    }
+  }
+}
